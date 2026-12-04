@@ -1,16 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
+<x-layouts.auth title="Login">
+  <div class="text-center mb-8">
+    <h1 class="text-3xl font-bold">Sign up</h1>
+    <p class="text-neutral-500">We just need a few things to create your account.</p>
+  </div>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Register</title>
-</head>
-
-<body>
-  <h1>Register</h1>
   <x-register-form />
-</body>
 
-</html>
+  <div class="text-center text-sm mt-6 text-neutral-500">
+    Already have a Simple Budget account?
+    <a href="{{ route('login') }}" class="text-primary">Sign In</a>
+  </div>
+</x-layouts.auth>

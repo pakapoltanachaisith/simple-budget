@@ -1,4 +1,4 @@
-<div class="input w-full pr-0 overflow-hidden" x-data="{ hide: false }">
+<div class="input w-full pr-0 overflow-hidden" x-data="{ hide: true }">
   <input
     :type="hide ? 'password' : 'text'"
     class="w-full"
